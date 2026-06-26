@@ -1,0 +1,32 @@
+# Переменные окружения с секретами
+.env
+
+# Виртуальное окружение Python
+venv/
+ENV/
+env/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Папки с пользовательскими данными
+documents/
+uploads/
+memory/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log

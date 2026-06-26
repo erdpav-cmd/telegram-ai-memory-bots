@@ -1,0 +1,6 @@
+aiogram
+openai
+python-dotenv
+chromadb
+pypdf
+python-docx
